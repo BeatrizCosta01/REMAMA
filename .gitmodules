@@ -1,3 +1,6 @@
 [submodule "Gp4-UX"]
 	path = Gp4-UX
 	url = https://github.com/BeatrizCosta01/UX_RemamaEOncofitt.git
+[submodule "Garantia-de-Qualidade"]
+	path = Garantia-de-Qualidade
+	url = https://github.com/maariiclara/Garantia-de-Qualidade
